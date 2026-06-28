@@ -12,6 +12,7 @@ db.sqlite3
 .env
 .env.*
 *.log
+*.err
 
 .DS_Store
 Thumbs.db

@@ -1,0 +1,29 @@
+body {
+    color: #212529;
+}
+
+.navbar-brand {
+    letter-spacing: 0;
+}
+
+.card {
+    border-radius: 0.5rem;
+}
+
+.blog-content {
+    font-size: 1.05rem;
+    line-height: 1.75;
+}
+
+.blog-content img {
+    max-width: 100%;
+    height: auto;
+}
+
+textarea.form-control {
+    min-height: 180px;
+}
+
+.list-group-item.active {
+    border-color: #0d6efd;
+}
